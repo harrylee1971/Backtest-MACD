@@ -1,0 +1,17 @@
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.csproj.AssemblyReference.cache
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.GeneratedMSBuildEditorConfig.editorconfig
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.AssemblyInfoInputs.cache
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.AssemblyInfo.cs
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.csproj.CoreCompileInputs.cache
+E:\WinAPP\00 Finance\TSMCBacktest\bin\Debug\net8.0-windows\TSMCBacktest.exe
+E:\WinAPP\00 Finance\TSMCBacktest\bin\Debug\net8.0-windows\TSMCBacktest.deps.json
+E:\WinAPP\00 Finance\TSMCBacktest\bin\Debug\net8.0-windows\TSMCBacktest.runtimeconfig.json
+E:\WinAPP\00 Finance\TSMCBacktest\bin\Debug\net8.0-windows\TSMCBacktest.dll
+E:\WinAPP\00 Finance\TSMCBacktest\bin\Debug\net8.0-windows\TSMCBacktest.pdb
+E:\WinAPP\00 Finance\TSMCBacktest\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBack.CD420A3B.Up2Date
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.dll
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\refint\TSMCBacktest.dll
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.pdb
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\TSMCBacktest.genruntimeconfig.cache
+E:\WinAPP\00 Finance\TSMCBacktest\obj\Debug\net8.0-windows\ref\TSMCBacktest.dll
